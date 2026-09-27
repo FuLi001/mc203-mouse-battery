@@ -16,8 +16,12 @@ status requests on report ID `0x08`. It waits for a checksum-valid battery
 status reply before updating its displayed value. A timeout clears the current
 reading rather than showing a stale value.
 
-No ordinary input report is parsed, stored, or logged. The implementation does
-not send configuration, firmware, lighting, DPI, button, or macro commands.
+The occurrence of mouse input report ID `0x01` is used as a short-lived
+activity signal. The input payload is not parsed, stored, or logged. Automatic
+battery requests pause after five seconds without such a report. This is an
+activity heuristic, not a confirmed firmware sleep indicator. The
+implementation does not send configuration, firmware, lighting, DPI, button,
+or macro commands.
 
 ## Voltage conversion points
 

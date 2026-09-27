@@ -22,9 +22,12 @@
 - 在菜单中显示最近一次有效读数的电池电压（mV）。
 - 充电中显示绿色闪电；设备报告满电时显示“已充满”。
 - 支持“立即刷新”和“开机自动启动”。
-- 每 10 秒自动刷新一次；插入或拔出充电线后通常会在 10 秒内更新。
+- 菜单中可选 1、3、10、30、60 秒或 10、30 分钟刷新，并记住选择；默认 10 分钟。
+- 默认开启“仅在鼠标活动时查询”：最近 5 秒内没有收到 MC203 鼠标活动报告，就暂停自动电量查询；再次活动且读数到期时立即查询。
+- 每次连接后，检测到鼠标活动才开始每秒查询；收到第一条有效电量回复后才切换到所选间隔。活动停止后不会继续每秒查询。
+- 这是根据鼠标活动推断的省电策略，不能读取固件的确切休眠标志。鼠标静置充电时，状态可能延迟到下次活动或手动“立即刷新”才更新。
 - 只匹配 MC203 的指定 HID 状态接口；不使用蓝牙。
-- 不记录鼠标移动、按键、滚轮或个人数据。诊断信息只保存在内存中，直到退出应用。
+- 仅利用目标鼠标的输入报告是否到达判断活动；不解析或记录移动、按键、滚轮内容。诊断信息只保存在内存中，直到退出应用。
 
 ### 电量换算
 
@@ -75,9 +78,12 @@ It does **not** support Bluetooth, keyboards, or other TAIDU mice. A matching or
 - Shows the voltage (mV) from the latest valid battery report in the menu.
 - Shows a green lightning bolt while charging and “Fully charged” when reported by the device.
 - Includes manual refresh and Launch at Login.
-- Refreshes automatically every 10 seconds; plugging or unplugging the charging cable normally appears within 10 seconds.
+- Offers 1, 3, 10, 30, or 60 second intervals, plus 10 or 30 minutes, and remembers the selection. The default is 10 minutes.
+- “Query only while mouse is active” is on by default. Automatic battery requests pause after five seconds without an MC203 mouse activity report. When activity resumes, an overdue reading is requested immediately.
+- After each connection, one-second retries begin only when mouse activity is detected. A valid battery reply switches to the chosen interval; retries pause again when activity stops.
+- Activity is a proxy, not the firmware's exact sleep flag. If the mouse is charging while stationary, the display may update only after the next movement or manual refresh.
 - Matches only the specified MC203 HID status interfaces; no Bluetooth is used.
-- Does not record pointer movement, buttons, scrolling, or personal data. Diagnostics stay in memory only until the app quits.
+- Uses only the occurrence of input reports from the target mouse to detect activity; it does not parse or record movement, buttons, or scrolling. Diagnostics stay in memory only until the app quits.
 
 ### Battery conversion
 

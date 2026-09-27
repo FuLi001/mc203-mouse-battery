@@ -9,10 +9,10 @@
 <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
 <key>CFBundleName</key><string>鼠标电量</string>
 <key>CFBundlePackageType</key><string>APPL</string>
-<key>CFBundleShortVersionString</key><string>1.0.8</string>
-<key>CFBundleVersion</key><string>9</string>
+<key>CFBundleShortVersionString</key><string>1.0.9</string>
+<key>CFBundleVersion</key><string>10</string>
 <key>LSMinimumSystemVersion</key><string>13.0</string>
 <key>LSUIElement</key><true/>
 <key>NSHumanReadableCopyright</key><string>Personal utility for TAIDU MC203</string>
-<key>NSInputMonitoringUsageDescription</key><string>仅读取 TAIDU MC203 鼠标指定 HID 状态通道的电量状态，不记录鼠标操作。</string>
+<key>NSInputMonitoringUsageDescription</key><string>检测 TAIDU MC203 是否有鼠标活动，并读取电量状态；不解析或记录移动、按键内容。</string>
 </dict></plist>
