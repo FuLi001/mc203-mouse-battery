@@ -1,5 +1,9 @@
 # TAIDU MC203 MouseBattery for macOS（仅支持钛度 MC203）
 
+> **需要配置按键、DPI、灯效或宏？** 请前往 [MC203 驱动中心](https://github.com/FuLi001/mc203-center)，支持 Windows、macOS 和可选的 NAS 同步。只想在 Mac 菜单栏查看电量，可以继续使用本项目。
+>
+> For button mapping, DPI, lighting, macros and optional NAS sync, see [MC203 Center](https://github.com/FuLi001/mc203-center). This repository remains the lightweight macOS battery monitor.
+
 [English](#english) · [简体中文](#简体中文)
 
 > **Unofficial utility.** This project is independently developed and is not affiliated with, endorsed by, or supported by TAIDU. “TAIDU” and “MC203” are used only to identify compatible hardware and may be trademarks of their respective owners.
